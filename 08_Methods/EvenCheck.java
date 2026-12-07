@@ -14,8 +14,8 @@ public class EvenCheck {
         }
     }
 
-    static boolean iseven(int num){
-        if(num%2==0){
+    static boolean iseven(int number){
+        if(number%2==0){
             return true ;
         }else {
             return false ;
